@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Password Generator</title>
+
+    <!-- Bootstrap-->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+
+    <!-- CSS-->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+
+<body>
+
+    <div class="card p-4 bg-light">
+        <h4 class="text-center mb-3">🔐 Password Generator</h4>
+
+        <div class="password-box mb-2">
+            <input type="text" id="password" class="form-control" placeholder="Generated password" readonly>
+            <span class="copy-btn" onclick="copyPassword()">📋</span>
+        </div>
+
+        <small id="strengthText">Strength: -</small>
+        <div class="strength-bar mb-3">
+            <div id="strengthBar" class="fill"></div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Password Length</label>
+            <input type="number" id="length" class="form-control" value="8" min="4" max="20">
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="uppercase" checked>
+            <label class="form-check-label">Uppercase</label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="lowercase" checked>
+            <label class="form-check-label">Lowercase</label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="numbers" checked>
+            <label class="form-check-label">Numbers</label>
+        </div>
+
+        <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" id="symbols">
+            <label class="form-check-label">Symbols</label>
+        </div>
+
+        <button class="btn btn-primary w-100" onclick="generatePassword()">
+            Generate Password
+        </button>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
